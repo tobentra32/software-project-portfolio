@@ -9,7 +9,7 @@ A collection of software products and technology projects focused on solving pra
 
 ## 🚀 Featured Projects
 
-### 1. InsightFlow AI
+### [1. InsightFlow AI](https://github.com/tobentra32/insightflow-ai-showcase)
 
 **Logistics Documentation and Operational Intelligence**
 
@@ -27,7 +27,7 @@ InsightFlow AI is a logistics technology platform designed to improve documentat
 
 ---
 
-### 2. AWB Verification
+### [2. AWB Verification](https://github.com/tobentra32/awb-verification-showcase)
 
 **AI-Assisted Air Cargo Document Verification**
 
@@ -45,7 +45,7 @@ AWB Verification is a software project focused on improving the consistency and 
 
 ---
 
-### 3. CargoVision AI
+### [3. CargoVision AI](https://github.com/tobentra32/cargovision-ai-showcase)
 
 **Offline-First Cargo Inspection Technology**
 
